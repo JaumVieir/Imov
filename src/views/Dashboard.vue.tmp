@@ -1,0 +1,30 @@
+const stats = ref([
+  {
+    key: 'brokers',
+    title: 'Corretores',
+    total: totalBrokers,
+    approved: brokersApproved,
+    rejected: brokersRejected,
+    icon: '⬛',  // ícone grid como na barra lateral
+  },
+  {
+    key: 'clients',
+    title: 'Clientes',
+    total: totalClients,
+    approved: clientsApproved,
+    notApproved: clientsNotApproved,
+    icon: '👥',  // ícone de pessoas como na barra lateral
+  },
+  {
+    key: 'brokersPending',
+    title: 'Corretores Pendentes',
+    total: brokersPending,
+    icon: '🏠',  // ícone casa como na barra lateral
+  },
+  {
+    key: 'clientsPending',
+    title: 'Clientes Pendentes',
+    total: clientsPending,
+    icon: '📊',  // ícone gráfico como na barra lateral
+  },
+])
